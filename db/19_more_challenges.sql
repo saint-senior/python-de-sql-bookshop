@@ -1,7 +1,8 @@
 \c my_bookshop
 
-select ARRAY_AGG(title)
-from books;
+select title,ARRAY_AGG(title)
+from books
+group by title;
 
 
 create table users(
